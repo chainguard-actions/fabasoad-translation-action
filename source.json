@@ -1,6 +1,16 @@
 {
   "owner": "fabasoad",
   "repo": "translation-action",
-  "version": "",
-  "url": "https://github.com/fabasoad/translation-action"
+  "version": "v4.3.0",
+  "commit_sha": "bcea122459bdc532bef51cac9bbb321b6d727404",
+  "url": "https://github.com/fabasoad/translation-action",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/fabasoad/translation-action/v4.3.0/sha256-f2f56c7b37de01bd258fbe04c04323b5deeff7a8246f952f452151de19f9dd67.tar.gz",
+    "sha256": "f2f56c7b37de01bd258fbe04c04323b5deeff7a8246f952f452151de19f9dd67",
+    "size_bytes": 660702
+  }
 }

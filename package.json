@@ -1,0 +1,46 @@
+{
+  "name": "translation-action",
+  "version": "4.2.9",
+  "description": "This GitHub action translates any text from any language to any language.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --platform=node --target=node24 --outfile=dist/index.js",
+    "lint": "biome lint --write src",
+    "test": "vitest run --coverage",
+    "clean": "rm -rf coverage && rm -rf temp",
+    "clean:unsafe": "rm -f pnpm-lock.yaml && rm -rf node_modules && rm -rf dist"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fabasoad/translation-action.git"
+  },
+  "keywords": [
+    "actions",
+    "translation",
+    "translator",
+    "lang"
+  ],
+  "author": "Yevhen Fabizhevskyi",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/fabasoad/translation-action/issues"
+  },
+  "homepage": "https://github.com/fabasoad/translation-action#readme",
+  "dependencies": {
+    "@actions/core": "~3.0.1",
+    "@aws-sdk/client-translate": "~3.1188.0",
+    "cross-fetch": "~4.1.0",
+    "deepl-node": "~2.0.0",
+    "google-translate-api-x": "~10.7.3",
+    "typed-rest-client": "~3.1.3"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "~2.6.9",
+    "@vitest/coverage-v8": "~5.1.2",
+    "dotenv": "~18.0.10",
+    "esbuild": "~0.28.2",
+    "typescript": "~7.0.2",
+    "vitest": "~5.1.2"
+  },
+  "packageManager": "pnpm@12.29.0"
+}
