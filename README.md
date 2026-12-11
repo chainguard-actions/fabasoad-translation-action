@@ -20,6 +20,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v4.2.7 | [`v4.2.7`](https://github.com/chainguard-actions/fabasoad-translation-action/tree/v4.2.7) | [`52fde40`](https://github.com/fabasoad/translation-action/commit/52fde40e6ed785c719eb3586025f8b28b93bb870) | [`HARDENING.md`](https://github.com/chainguard-actions/fabasoad-translation-action/blob/v4.2.7/HARDENING.md) |
 | v4.2.8 | [`v4.2.8`](https://github.com/chainguard-actions/fabasoad-translation-action/tree/v4.2.8) | [`43a711f`](https://github.com/fabasoad/translation-action/commit/43a711f7512787f0aacb6f48833c9d383791bb9e) | [`HARDENING.md`](https://github.com/chainguard-actions/fabasoad-translation-action/blob/v4.2.8/HARDENING.md) |
 | v4.2.9 | [`v4.2.9`](https://github.com/chainguard-actions/fabasoad-translation-action/tree/v4.2.9) | [`e93c756`](https://github.com/fabasoad/translation-action/commit/e93c7566c42d8462a950c8c23cd4f56839db6e97) | [`HARDENING.md`](https://github.com/chainguard-actions/fabasoad-translation-action/blob/v4.2.9/HARDENING.md) |
+| v4.3.0 | [`v4.3.0`](https://github.com/chainguard-actions/fabasoad-translation-action/tree/v4.3.0) | [`bcea122`](https://github.com/fabasoad/translation-action/commit/bcea122459bdc532bef51cac9bbb321b6d727404) | [`HARDENING.md`](https://github.com/chainguard-actions/fabasoad-translation-action/blob/v4.3.0/HARDENING.md) |
 
 ## Privacy
 
